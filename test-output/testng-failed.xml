@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Failed suite [App Test Suite]" guice-stage="DEVELOPMENT" verbose="4">
+  <test thread-count="5" name="OpenCart_Registration(failed)" verbose="4">
+    <parameter name="browser" value="chrome"/>
+    <parameter name="url" value="https://naveenautomationlabs.com/opencart/index.php?route=account/register"/>
+    <classes>
+      <class name="TestCases.OpenCartRegistrtion">
+        <methods>
+          <include name="setUp"/>
+          <include name="registrationTest" invocation-numbers="0 1"/>
+          <include name="tearDown"/>
+        </methods>
+      </class> <!-- TestCases.OpenCartRegistrtion -->
+    </classes>
+  </test> <!-- OpenCart_Registration(failed) -->
+</suite> <!-- Failed suite [App Test Suite] -->

@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="2" passed="2" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-04-09T20:13:08 IST" name="App Test Suite" finished-at="2026-04-09T20:13:19 IST" duration-ms="11879">
+    <groups>
+    </groups>
+    <test started-at="2026-04-09T20:13:08 IST" name="OpenCart_Registration" finished-at="2026-04-09T20:13:19 IST" duration-ms="11879">
+      <class name="TestCases.OpenCartRegistrtion">
+        <test-method is-config="true" signature="setUp(java.lang.String,java.lang.String)[pri:0, instance:TestCases.OpenCartRegistrtion@49438269]" started-at="2026-04-09T20:13:08 IST" name="setUp" finished-at="2026-04-09T20:13:17 IST" duration-ms="9249" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[https://naveenautomationlabs.com/opencart/index.php?route=account/register]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="registrationTest(java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:TestCases.OpenCartRegistrtion@49438269]" started-at="2026-04-09T20:13:17 IST" name="registrationTest" data-provider="doGetDataForRegistrion" finished-at="2026-04-09T20:13:18 IST" duration-ms="1208" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Amul]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[Rani]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[amul@gmail.com]]>
+              </value>
+            </param>
+            <param index="3">
+              <value>
+                <![CDATA[454662]]>
+              </value>
+            </param>
+            <param index="4">
+              <value>
+                <![CDATA[amul@123]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- registrationTest -->
+        <test-method signature="registrationTest(java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:TestCases.OpenCartRegistrtion@49438269]" started-at="2026-04-09T20:13:18 IST" name="registrationTest" data-provider="doGetDataForRegistrion" finished-at="2026-04-09T20:13:19 IST" duration-ms="941" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[praveen]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[madasamy]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[praveen@gmail.com]]>
+              </value>
+            </param>
+            <param index="3">
+              <value>
+                <![CDATA[587654]]>
+              </value>
+            </param>
+            <param index="4">
+              <value>
+                <![CDATA[praveen@123]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- registrationTest -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:TestCases.OpenCartRegistrtion@49438269]" started-at="2026-04-09T20:13:19 IST" name="tearDown" finished-at="2026-04-09T20:13:19 IST" duration-ms="405" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- TestCases.OpenCartRegistrtion -->
+    </test> <!-- OpenCart_Registration -->
+  </suite> <!-- App Test Suite -->
+</testng-results>

@@ -1,0 +1,12 @@
+package TestNgPackage;
+
+import org.testng.annotations.Test;
+
+public class InvocationCount {
+
+	@Test (invocationCount = 5)
+	public void postCall() {
+		System.out.println("postcall API");
+	}
+}
+

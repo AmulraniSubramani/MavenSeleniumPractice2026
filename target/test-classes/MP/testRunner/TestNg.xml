@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+
+<suite name="App Test Suite" verbose="4">
+
+	<test name="AmazonTest">
+		<classes>
+			<class name="TestCases.AmazonTest"></class>
+		</classes>
+
+	</test>
+
+	<test name="Freshworks">
+		<classes>
+			<class name="TestCases.Freshworks"></class>
+		</classes>
+
+	</test>
+
+
+</suite>
